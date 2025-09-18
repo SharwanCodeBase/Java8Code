@@ -1,0 +1,34 @@
+import java.util.ArrayList;
+import java.util.List;
+
+public class SubarrayFinder {
+
+    public static List<List<Integer>> findSubarraysWithTargetSum(int[] nums, int target) {
+        List<List<Integer>> result = new ArrayList<>();
+        
+        for (int i = 0; i < nums.length; i++) { // Outer loop for starting index
+            int currentSum = 0;
+            List<Integer> subarray = new ArrayList<>();
+            
+            for (int j = i; j < nums.length; j++) { // Inner loop for ending index
+                currentSum += nums[j]; // Update the sum
+                subarray.add(nums[j]); // Add current element to the subarray
+                
+                // Check if the current sum matches the target
+                if (currentSum == target) {
+                    result.add(new ArrayList<>(subarray)); // Add a copy of the subarray to the result
+                }
+            }
+        }
+        
+        return result;
+    }
+
+    public static void main(String[] args) {
+        int[] nums = {5, 4, -1, 7, 8};
+        int target = 11;
+
+        List<List<Integer>> subarrays = findSubarraysWithTargetSum(nums, target);
+        System.out.println("Subarrays with target sum " + target + ": " + subarrays);
+    }
+}

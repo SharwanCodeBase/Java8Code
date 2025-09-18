@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.coding.array.FindPairsWithSumAndIndicesOptimized&apos; to &apos;FindPairsWithSumAndIndices&apos;&#x0D;&#x0A;- Original project: &apos;SkJava8Code&apos;&#x0D;&#x0A;- Original element: &apos;com.coding.array.FindPairsWithSumAndIndicesOptimized&apos;&#x0D;&#x0A;- Renamed element: &apos;com.coding.array.FindPairsWithSumAndIndices&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;FindPairsWithSumAndIndicesOptimized&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;com.coding.array{FindPairsWithSumAndIndicesOptimized.java[FindPairsWithSumAndIndicesOptimized" matchStrategy="1" name="FindPairsWithSumAndIndices" qualified="false" references="true" similarDeclarations="false" stamp="1733125349147" textual="false" version="1.0"/>
+</session>
